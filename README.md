@@ -20,11 +20,11 @@ I'm an Informatics student who enjoys learning how things work and turning ideas
 - 🧠 I believe in understanding the code, not just making it work.
 
 ### Tech Stack
-
+<center>
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,python,html,css,github,vscode" alt="Tech Stack" />
 </p>
-
+</center>
 ### Currently
 
 Learning by building. Improving through debugging.
