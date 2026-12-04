@@ -20,17 +20,17 @@ I'm an Informatics student who enjoys learning how things work and turning ideas
 - 🧠 I believe in understanding the code, not just making it work.
 
 ### Tech Stack
-<center>
+<div align="center">
 <p>
   <img src="https://skillicons.dev/icons?i=cpp,python,html,css,github,vscode" alt="Tech Stack" />
 </p>
-</center>
+</div>
 ### Currently
 
 Learning by building. Improving through debugging.
 
 ---
 
-<p align="center">
+<div align="center">
   <i>Less noise. More code. Continuous growth.</i>
-</p>
+</div>
