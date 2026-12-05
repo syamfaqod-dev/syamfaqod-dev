@@ -25,11 +25,6 @@ I'm an Informatics student who enjoys learning how things work and turning ideas
   <img src="https://skillicons.dev/icons?i=cpp,python,html,css,github,vscode" alt="Tech Stack" />
 </p>
 </div>
-### Currently
-
-Learning by building. Improving through debugging.
-
----
 
 <div align="center">
   <i>Less noise. More code. Continuous growth.</i>
