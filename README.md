@@ -26,6 +26,8 @@ I'm an Informatics student who enjoys learning how things work and turning ideas
 </p>
 </div>
 
+---
+
 <div align="center">
   <i>Less noise. More code. Continuous growth.</i>
 </div>
